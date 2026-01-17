@@ -1,4 +1,4 @@
-# Datenschutzerklärung
+# Datenschutzerklärung CottaConnect-App
 
 ## 1. Allgemeine Hinweise
 Der Schutz deiner persönlichen Daten ist uns wichtig. Diese App dient ausschließlich dazu, Inhalte einer externen Webseite darzustellen. Eine darüberhinausgehende Verarbeitung personenbezogener Daten durch die App selbst findet nicht statt.
